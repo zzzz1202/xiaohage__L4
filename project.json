@@ -1,0 +1,16 @@
+{
+  "name": "L4《简历优化（下）》",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/ac7de1c8/IyHBE-ycw0CppKtnm_tdw.png"
+}
