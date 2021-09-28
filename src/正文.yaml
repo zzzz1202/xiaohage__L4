@@ -39,7 +39,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 关于简历其他的板块的撰写，你别看它们在简历中的占比不大，但这里藏着很多你可能没意识到的陷阱！
+        - 关于简历其他板块的撰写，你别看它们在简历中的占比不大，但这里藏着很多你可能没意识到的陷阱！
 
     - 单选:
         选项:
@@ -48,7 +48,7 @@ $schema: Dialog
 
     - 旁白: 请点击下方视频，观看具体讲解👇
     - 视频:
-        地址: https://static.cleword.cn/uploads/cc453781/NXSaRH3JZB1L6BFN-rhK5.mp4 
+        地址: https://static.cleword.cn/uploads/cc453781/ns4u0uAwS6DrpNbbcODK0.mp4
  
     - 发言:
         谁: 小哈哥
@@ -194,7 +194,7 @@ $schema: Dialog
         
     - 旁白: 请点击下方视频，观看具体讲解👇
     - 视频:
-        地址: https://static.cleword.cn/uploads/cc453781/ns4u0uAwS6DrpNbbcODK0.mp4
+        地址: https://static.cleword.cn/uploads/cc453781/NXSaRH3JZB1L6BFN-rhK5.mp4 
 
     - 发言:
         谁: 小哈哥
