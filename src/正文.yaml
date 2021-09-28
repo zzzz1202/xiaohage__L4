@@ -248,7 +248,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 1、简历的排版要遵循2个原则：
+        - 一、简历的排版要遵循2个原则：
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/jpwSPHAe72Smut_Lndelm.JPG
     - 图片:
@@ -265,7 +265,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 2、简历的投递渠道有以下这些：
+        - 二、简历的投递渠道有以下这些：
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/60ZTCjS_dckeYssGajy33.JPG
     - 发言:
